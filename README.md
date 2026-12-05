@@ -1,6 +1,6 @@
 # python-final-project
 
-#Basketball Shootout
+Basketball Shootout
 
 ## Project Description
 Basketball Challenge is a two-player basketball shooting game made with Python and Pygame. Players take turns shooting basketballs and trying to earn the highest score.
